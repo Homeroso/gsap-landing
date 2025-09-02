@@ -1,3 +1,5 @@
+import Hero from "@/components/hero";
+import Navbar from "@/components/navbar";
 import gsap from "gsap";
 import { ScrollTrigger, SplitText } from "gsap/all";
 
@@ -5,8 +7,10 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 
 export default function Home() {
   return (
-    <div className="flex-center h-[100vh]">
-      <h1 className="text-4xl text-emerald-200 font-modern-negra">GSAP Landing Page</h1>
-    </div>
+    <main>
+      <Navbar />
+      <Hero />
+      <div className="h-dvh bg-black"></div>
+    </main>
   );
 }
